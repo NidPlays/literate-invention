@@ -327,7 +327,7 @@
   "url": "https://www.houseofceramics.in/products/kadak-chai-lovers-mug",
   "price": 395,
   "compareAt": 799,
-  "soldOut": true,
+  "soldOut": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/WhatsApp_Image_2026-07-17_at_1.43.30_PM.jpg?v=1784276278",
    "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/WhatsApp_Image_2026-07-17_at_1.43.31_PM.jpg?v=1784276277"
@@ -1159,23 +1159,6 @@
   ]
  },
  {
-  "id": "house-of-ceramics-9026987294869",
-  "brand": "house-of-ceramics",
-  "title": "Heartstrings Coffee Mug",
-  "url": "https://www.houseofceramics.in/products/heartstrings-coffee-mug",
-  "price": 375,
-  "compareAt": 799,
-  "soldOut": false,
-  "images": [
-   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Heartstrings_Coffee_Mug.jpg?v=1768384024",
-   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/WhatsApp_Image_2026-01-13_at_5.55.35_PM_2.jpg?v=1768384024"
-  ],
-  "blurb": "Material: Ceramic Color: Multi-color Capacity: Mug: 250ml approx. Package Content : 1 Coffee Mug Item Dimensions: Coffee Mug: 4.5inc. Dia X 3inc ht. approx. Finish: Glossy Feature: Freezer, Dishwasher & Microwave Safe Di",
-  "vibes": [
-   "chai & coffee"
-  ]
- },
- {
   "id": "house-of-ceramics-9232800514197",
   "brand": "house-of-ceramics",
   "title": "Riviera Blue Stripe Mug",
@@ -1336,24 +1319,6 @@
   ]
  },
  {
-  "id": "house-of-ceramics-9072979869845",
-  "brand": "house-of-ceramics",
-  "title": "Pink Daisy Dew Mug",
-  "url": "https://www.houseofceramics.in/products/pink-daisy-dew-mug",
-  "price": 370,
-  "compareAt": 799,
-  "soldOut": true,
-  "images": [
-   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/WhatsApp_Image_2026-02-25_at_11.42.40_AM.jpg?v=1772002766",
-   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/WhatsApp_Image_2026-02-25_at_11.42.40_AM_1.jpg?v=1772002766"
-  ],
-  "blurb": "Material: Ceramic Color: Multi-color Capacity: Mug: 300ml Package Content: 1 Coffee Mug Item Dimensions - LxWxH: Mug: 5.5inc. Diameter, 3.5inc. Ht. Finish: Glossy Feature: Freezer, Dishwasher & Microwave Safe Disclaimer:",
-  "vibes": [
-   "florals",
-   "pastel"
-  ]
- },
- {
   "id": "house-of-ceramics-8978667470997",
   "brand": "house-of-ceramics",
   "title": "Holiday Snowkiss Red Mug",
@@ -1485,7 +1450,7 @@
   "url": "https://www.houseofceramics.in/products/rustic-blossom-coffee-mug",
   "price": 395,
   "compareAt": 799,
-  "soldOut": true,
+  "soldOut": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/IMG-20250711-WA0086.jpg?v=1752775624"
   ],
@@ -2400,24 +2365,6 @@
   ]
  },
  {
-  "id": "house-of-ceramics-8978706694293",
-  "brand": "house-of-ceramics",
-  "title": "Merry Tree Red Coffee Mug",
-  "url": "https://www.houseofceramics.in/products/merry-tree-red-coffee-mug",
-  "price": 395,
-  "compareAt": 1099,
-  "soldOut": false,
-  "images": [
-   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/IMG-20251125-WA0168.jpg?v=1764222379",
-   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/IMG-20251125-WA0167.jpg?v=1764222379",
-   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Merry_Tree_Red_Mug.jpg?v=1764222378"
-  ],
-  "blurb": "Material: Ceramic Color: Multi-color Capacity: 350ml approx. Package Content : 1 Coffee Mug Item Dimensions: 5inc. Diameter X 3.5inc ht. approx. Finish: Semi-Gloss Feature: Freezer, Dishwasher & Microwave Safe Disclaimer",
-  "vibes": [
-   "chai & coffee"
-  ]
- },
- {
   "id": "house-of-ceramics-8978705318037",
   "brand": "house-of-ceramics",
   "title": "Merry Tree Pink Coffee Mug",
@@ -2730,7 +2677,7 @@
   "url": "https://www.houseofceramics.in/products/minty-book-love-mug",
   "price": 395,
   "compareAt": 999,
-  "soldOut": false,
+  "soldOut": true,
   "images": [
    "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Minty_Book_Love_Mug_4.jpg?v=1788980870",
    "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Minty_Book_Love_Mug_5.jpg?v=1788980869",
@@ -2869,24 +2816,6 @@
   ]
  },
  {
-  "id": "house-of-ceramics-9336690966677",
-  "brand": "house-of-ceramics",
-  "title": "Golden Citrus Mug",
-  "url": "https://www.houseofceramics.in/products/golden-citrus-mug",
-  "price": 395,
-  "compareAt": 999,
-  "soldOut": false,
-  "images": [
-   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Golden_Citrus_Mug_1.jpg?v=1786712553",
-   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Golden_Citrus_Mug_2.jpg?v=1786712553",
-   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Golden_Citrus_Mug_3.jpg?v=1786712553"
-  ],
-  "blurb": "Warm and golden! The Golden Citrus Mug is a hand-painted ceramic mug with a rich golden citrus design and lid — glossy finish, perfect for your favourite hot beverages. Product Details: Material: Ceramic Color: Multi-col",
-  "vibes": [
-   "everyday"
-  ]
- },
- {
   "id": "house-of-ceramics-9336690868373",
   "brand": "house-of-ceramics",
   "title": "Red Citrus Mug",
@@ -2911,7 +2840,7 @@
   "url": "https://www.houseofceramics.in/products/pink-sprinkle-cupcake-mug",
   "price": 395,
   "compareAt": 799,
-  "soldOut": true,
+  "soldOut": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Pink_Sprinkle_Cupcake_Mug_1.jpg?v=1786711901",
    "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Pink_Sprinkle_Cupcake_Mug_3.jpg?v=1786711901",
@@ -3190,23 +3119,6 @@
   "blurb": "Sip in style with the Diet Coke Fizz Sipper — a hand-painted ceramic mug inspired by the iconic Diet Coke can. A fun, retro collectible for your daily drinks! Product Details: Material: Ceramic Color: Multi-color Finish:",
   "vibes": [
    "everyday"
-  ]
- },
- {
-  "id": "house-of-ceramics-8770760769685",
-  "brand": "house-of-ceramics",
-  "title": "Cocoa The Bear Mug & Pasta Plate Combo (Set of 2)",
-  "url": "https://www.houseofceramics.in/products/cocoa-the-bear-mug-pasta-plate-combo-set-of-2",
-  "price": 599,
-  "compareAt": 1599,
-  "soldOut": false,
-  "images": [
-   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/635.jpg?v=1745849996"
-  ],
-  "blurb": "Material: Ceramic Color: Multi-color Finish: Glossy Finish Package Content: 1 Mug, 1 Pasta Plate Capacity: Coffee Mug: 300ml. Item Dimensions: (LxWxH): Mug: 4.5inc. Dia., 3.5inc. Ht., Pasta Plate: 7inc. Dia. Feature: Dis",
-  "vibes": [
-   "cats & critters",
-   "sets & combos"
   ]
  },
  {
@@ -3619,7 +3531,7 @@
   "url": "https://www.houseofceramics.in/products/azure-citrus-combo-set-set-of-2",
   "price": 875,
   "compareAt": 1799,
-  "soldOut": true,
+  "soldOut": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Azure_Citrus_Combo_Set_Set_of_2_3.jpg?v=1780580394",
    "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Azure_Citrus_Coffee_Mug.jpg?v=1780580401",
@@ -3949,7 +3861,7 @@
   "url": "https://klaylist.com/products/orb-coffee-mug-with-splatter-effect",
   "price": 490,
   "compareAt": null,
-  "soldOut": true,
+  "soldOut": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0555/8314/6033/files/coffee-mug-with-splatter-effect.jpg?v=1775475647",
    "https://cdn.shopify.com/s/files/1/0555/8314/6033/files/coffee-mug-white-and-black.jpg?v=1775475679",
@@ -4021,7 +3933,7 @@
   "url": "https://klaylist.com/products/sunflower-cup-set",
   "price": 545,
   "compareAt": null,
-  "soldOut": true,
+  "soldOut": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0555/8314/6033/files/sunflowersetpurple.jpg?v=1713461215",
    "https://cdn.shopify.com/s/files/1/0555/8314/6033/files/purplesunflowersettopview.jpg?v=1713461232",
@@ -4223,7 +4135,7 @@
   "url": "https://klaylist.com/products/ceramic-coffee-mug-and-coaster-chequered",
   "price": 690,
   "compareAt": null,
-  "soldOut": false,
+  "soldOut": true,
   "images": [
    "https://cdn.shopify.com/s/files/1/0555/8314/6033/files/ceramic-coffee-and-tea-mug.jpg?v=1759822567",
    "https://cdn.shopify.com/s/files/1/0555/8314/6033/files/ceramic-mug-and-coaster-chequered.jpg?v=1759822567",
@@ -4296,7 +4208,7 @@
   "url": "https://klaylist.com/products/ceramic-breakfast-bowl-mug-set-with-coaster",
   "price": 1395,
   "compareAt": null,
-  "soldOut": true,
+  "soldOut": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0555/8314/6033/files/ceramic-breakfast-set-by-klaylist.jpg?v=1763447570",
    "https://cdn.shopify.com/s/files/1/0555/8314/6033/files/ceramic-mug-and-coaster-for-breakfast.jpg?v=1763447570",
@@ -4979,7 +4891,7 @@
   "url": "https://craftribal.com/products/garden-harvest-mug",
   "price": 399,
   "compareAt": 1399,
-  "soldOut": false,
+  "soldOut": true,
   "images": [
    "https://cdn.shopify.com/s/files/1/0789/1333/9681/files/Untitleddesign-2026-07-27T150107.277.jpg?v=1785144845",
    "https://cdn.shopify.com/s/files/1/0789/1333/9681/files/Untitleddesign-2026-07-27T150215.658.jpg?v=1785144845",
@@ -6009,7 +5921,7 @@
   "url": "https://craftribal.com/products/green-tree-mug",
   "price": 399,
   "compareAt": null,
-  "soldOut": true,
+  "soldOut": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0789/1333/9681/files/41_b5ae0b4a-c394-4285-a3b6-526055dadfa1.jpg?v=1763129577"
   ],
@@ -6953,7 +6865,7 @@
   "url": "https://craftribal.com/products/cookie-house-sipper",
   "price": 699,
   "compareAt": 1199,
-  "soldOut": true,
+  "soldOut": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0789/1333/9681/files/32_a7feb12c-dfe6-4e71-8249-4a8af99bdda7.jpg?v=1763193958",
    "https://cdn.shopify.com/s/files/1/0789/1333/9681/files/33_eb3f6126-72eb-42e1-9ff4-c194e5c0b1f9.jpg?v=1763193958"
@@ -7025,7 +6937,7 @@
   "url": "https://craftribal.com/products/green-snow-tree-mug-duo",
   "price": 599,
   "compareAt": 799,
-  "soldOut": true,
+  "soldOut": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0789/1333/9681/files/40_67ec5de5-a47f-4b8a-a223-304171e97df5.jpg?v=1763129749"
   ],
@@ -7797,7 +7709,7 @@
   "url": "https://saabihouse.in/products/teddy-bear-ceramic-mug",
   "price": 299,
   "compareAt": 649,
-  "soldOut": false,
+  "soldOut": true,
   "images": [
    "https://cdn.shopify.com/s/files/1/0670/7960/2336/files/9193962C-B610-4675-B9A6-64831324E6E8_1_201_a.jpg?v=1746340981",
    "https://cdn.shopify.com/s/files/1/0670/7960/2336/files/488813FD-D89E-4DD7-91D8-51F211B5D13A_1_201_a.jpg?v=1746340981",
@@ -9274,7 +9186,7 @@
   "url": "https://saabihouse.in/products/coca-cola-ceramic-tumbler-with-straw",
   "price": 699,
   "compareAt": 999,
-  "soldOut": true,
+  "soldOut": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0670/7960/2336/files/ChatGPTImageAug27_2026_12_48_12AM.png?v=1787771911",
    "https://cdn.shopify.com/s/files/1/0670/7960/2336/files/ChatGPTImageAug27_2026_12_46_15AM.png?v=1787771909",
@@ -10200,7 +10112,7 @@
   "url": "https://craftribal.com/products/sukoon-chai-mug",
   "price": 365,
   "compareAt": 3899,
-  "soldOut": true,
+  "soldOut": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0789/1333/9681/files/Untitleddesign-2026-05-10T150026.228.png?v=1778405488",
    "https://cdn.shopify.com/s/files/1/0789/1333/9681/files/ChatGPTImageMay10_2026_01_32_16PM.png?v=1778405251",
@@ -12164,6 +12076,159 @@
   "blurb": "Cute Kitty Ceramic Mug Make every sip extra special with this adorable Cute Kitty Ceramic Mug! Featuring a charming 3D cat face design, cute closed eyes, tiny whiskers, a pretty pink nose, and a unique cat-tail-inspired ",
   "vibes": [
    "cats & critters"
+  ]
+ },
+ {
+  "id": "craftribal-10343294730529",
+  "brand": "craftribal",
+  "title": "The Chai Studio Mugs Trio Set",
+  "url": "https://craftribal.com/products/the-chai-studio-mugs-trio-set",
+  "price": 995,
+  "compareAt": 1299,
+  "soldOut": false,
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0789/1333/9681/files/ChatGPTImageMay10_2026_05_16_57PM.png?v=1778413843",
+   "https://cdn.shopify.com/s/files/1/0789/1333/9681/files/ChatGPTImageMay10_2026_05_18_38PM.png?v=1778413843"
+  ],
+  "blurb": "Celebrate every mood of chai with this handcrafted ceramic mug trio designed for true tea lovers. The Chai Studio Mugs Trio Set features three uniquely styled mugs — Kadak , Chai Ho Jaye , and Sukoon — inspired by comfor",
+  "vibes": [
+   "chai & coffee",
+   "sets & combos"
+  ]
+ },
+ {
+  "id": "craftribal-10532807377185",
+  "brand": "craftribal",
+  "title": "Blush Blue Flower Mug",
+  "url": "https://craftribal.com/products/blush-blue-flower-mug",
+  "price": 299,
+  "compareAt": 489,
+  "soldOut": false,
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0789/1333/9681/files/ChatGPTImageSep8_2026_05_38_31PM.png?v=1788869329"
+  ],
+  "blurb": "Bring timeless elegance to your everyday sipping with our Blush Blue Flower Mug , beautifully crafted in a soothing pink and red hue and finished with delicate white embossed floral detailing . This handmade ceramic mug ",
+  "vibes": [
+   "florals",
+   "pastel",
+   "bold & blue"
+  ]
+ },
+ {
+  "id": "craftribal-10532810064161",
+  "brand": "craftribal",
+  "title": "Pink Flower Mug",
+  "url": "https://craftribal.com/products/pink-flower-mug",
+  "price": 299,
+  "compareAt": 489,
+  "soldOut": false,
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0789/1333/9681/files/ChatGPTImageSep8_2026_05_41_38PM.png?v=1788869519"
+  ],
+  "blurb": "Bring timeless elegance to your everyday sipping with our Pink Flower Mug , beautifully crafted in a soothing blue hue and finished with delicate white embossed floral detailing . This handmade ceramic mug blends minimal",
+  "vibes": [
+   "florals",
+   "pastel"
+  ]
+ },
+ {
+  "id": "craftribal-10181408129313",
+  "brand": "craftribal",
+  "title": "Red Snow & Tree Mug Duo",
+  "url": "https://craftribal.com/products/red-snow-tree-duo",
+  "price": 749,
+  "compareAt": null,
+  "soldOut": false,
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0789/1333/9681/files/37_72446ddf-1ddb-484d-be32-91a45f1de08a.jpg?v=1763129692"
+  ],
+  "blurb": "The Red Snow & Tree Duo is a festive set of two handcrafted ceramic mugs featuring a vibrant red finish with snow detailing and a beautifully hand-painted Christmas tree design. Perfect for hot chocolate, coffee, holiday",
+  "vibes": [
+   "sets & combos"
+  ]
+ },
+ {
+  "id": "craftribal-10181407670561",
+  "brand": "craftribal",
+  "title": "Red tree mug",
+  "url": "https://craftribal.com/products/red-tree-mug",
+  "price": 399,
+  "compareAt": null,
+  "soldOut": false,
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0789/1333/9681/files/38_376af261-6da6-4c0b-bb00-a4629402e29a.jpg?v=1763129522"
+  ],
+  "blurb": "The Red Tree Design Mug is a handcrafted Christmas ceramic mug featuring a bold festive red base and detailed hand-painted Christmas tree artwork. Perfect for hot chocolate, coffee, and holiday gifting. Ideal for Christm",
+  "vibes": [
+   "everyday"
+  ]
+ },
+ {
+  "id": "craftribal-10747766898977",
+  "brand": "craftribal",
+  "title": "Ceramic Yellow Polka Dot Mug",
+  "url": "https://craftribal.com/products/cute-yellow-ceramic-polka-dot-mug",
+  "price": 329,
+  "compareAt": null,
+  "soldOut": false,
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0789/1333/9681/files/516uF_wQtsL._SL1080.jpg?v=1794471368",
+   "https://cdn.shopify.com/s/files/1/0789/1333/9681/files/Pale_Yellow_Star_Mug_with_Floral_Accents.png?v=1795698149",
+   "https://cdn.shopify.com/s/files/1/0789/1333/9681/files/Pastel_Yellow_Star_Rim_Mug.png?v=1795698148"
+  ],
+  "blurb": "Add a pop of playful charm to your coffee breaks with the Cute yellow Polka Dot Ceramic Mug by Craftribal. Featuring a beautiful pastel yellow finish, adorable brown polka dots, and a unique wavy rim, this handcrafted mu",
+  "vibes": [
+   "everyday"
+  ]
+ },
+ {
+  "id": "craftribal-10747748155681",
+  "brand": "craftribal",
+  "title": "Ceramic Blue Polka Dot Mug",
+  "url": "https://craftribal.com/products/cute-blue-ceramic-polka-dot-mug",
+  "price": 329,
+  "compareAt": null,
+  "soldOut": false,
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0789/1333/9681/files/51VZuVIxEIL._SL1080.jpg?v=1794471077"
+  ],
+  "blurb": "Add a pop of playful charm to your coffee breaks with the cute blue polka dot Ceramic Mug by Craftribal. Featuring a beautiful pastel blue finish, adorable brown polka dots, and a unique wavy rim, this handcrafted mug br",
+  "vibes": [
+   "bold & blue"
+  ]
+ },
+ {
+  "id": "craftribal-10747683406113",
+  "brand": "craftribal",
+  "title": "Ceramic Pink Polka Dot Mug",
+  "url": "https://craftribal.com/products/cute-pink-ceramic-polka-dot-mug",
+  "price": 385,
+  "compareAt": null,
+  "soldOut": false,
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0789/1333/9681/files/516dTiEohAL._SL1080.jpg?v=1794470829"
+  ],
+  "blurb": "Add a pop of playful charm to your coffee breaks with the cute pink polka dot Ceramic Mug by Craftribal. Featuring a beautiful pastel pink finish, adorable brown polka dots, and a unique wavy rim, this handcrafted mug br",
+  "vibes": [
+   "pastel"
+  ]
+ },
+ {
+  "id": "craftribal-10747608662305",
+  "brand": "craftribal",
+  "title": "Ceramic Green Polka Dot Mug",
+  "url": "https://craftribal.com/products/cute-green-ceramic-polka-dot-mug",
+  "price": 329,
+  "compareAt": null,
+  "soldOut": false,
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0789/1333/9681/files/51suqX_grvL._SL1080.jpg?v=1794470613",
+   "https://cdn.shopify.com/s/files/1/0789/1333/9681/files/Pastel_Green_Cup_with_Baby_s-Breath.png?v=1795697638",
+   "https://cdn.shopify.com/s/files/1/0789/1333/9681/files/Tilted_Green_Polka_Dot_Mug.png?v=1795697638"
+  ],
+  "blurb": "Add a pop of playful charm to your coffee breaks with the Cute Green Polka Dot Ceramic Mug by Craftribal. Featuring a beautiful pastel green finish, adorable brown polka dots, and a unique wavy rim, this handcrafted mug ",
+  "vibes": [
+   "matcha green"
   ]
  }
 ]
