@@ -761,26 +761,6 @@
   ]
  },
  {
-  "id": "house-of-ceramics-8770125693077",
-  "brand": "house-of-ceramics",
-  "title": "Sky Blue Glaze Tea Cup (Set of 2)",
-  "url": "https://www.houseofceramics.in/products/sky-blue-glaze-tea-cup",
-  "price": 385,
-  "compareAt": 899,
-  "soldOut": false,
-  "images": [
-   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/IMG-20250427-WA0037.jpg?v=1745779305",
-   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/IMG-20250427-WA0035.jpg?v=1745779305",
-   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/IMG-20250427-WA0034.jpg?v=1745779305"
-  ],
-  "blurb": "Material: Ceramic Color: Multi-color Package Content: 2 Tea Cup Capacity (ml): Coffee Mug: 150ml. Item Dimensions: (LxWxH): Mug: 3.5inc. Diameter, 3inc. Ht. Finish: Glossy Feature: Dishwasher & Microwave Safe, Lead Free",
-  "vibes": [
-   "sets & combos",
-   "pastel",
-   "bold & blue"
-  ]
- },
- {
   "id": "house-of-ceramics-8770124775573",
   "brand": "house-of-ceramics",
   "title": "Yellow Glaze Tea Cup (Set of 2)",
@@ -2027,7 +2007,7 @@
   "url": "https://www.houseofceramics.in/products/pour-your-love-red-mug-copy",
   "price": 395,
   "compareAt": 799,
-  "soldOut": false,
+  "soldOut": true,
   "images": [
    "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Pour_Your_Love_Red_Mug.jpg?v=1772185189",
    "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/WhatsApp_Image_2026-02-25_at_11.42.39_AM_2.jpg?v=1772185200",
@@ -2117,7 +2097,7 @@
   "url": "https://www.houseofceramics.in/products/sprinkle-of-hearts-heart-coffee-mug",
   "price": 375,
   "compareAt": 799,
-  "soldOut": false,
+  "soldOut": true,
   "images": [
    "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/WhatsApp_Image_2026-03-26_at_12.59.01_PM_1.jpg?v=1774513317",
    "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/WhatsApp_Image_2026-03-26_at_12.59.01_PM.jpg?v=1774513317"
@@ -2551,7 +2531,7 @@
   "url": "https://www.houseofceramics.in/products/lemon-lime-juice-glass",
   "price": 499,
   "compareAt": 999,
-  "soldOut": false,
+  "soldOut": true,
   "images": [
    "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Lemon-Lime_Juice_Glass_3.jpg?v=1788983691",
    "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Lemon-Lime_Juice_Glass_5.jpg?v=1788983691",
@@ -2659,7 +2639,7 @@
   "url": "https://www.houseofceramics.in/products/golden-mango-mug-with-lid",
   "price": 395,
   "compareAt": 999,
-  "soldOut": false,
+  "soldOut": true,
   "images": [
    "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Golden_Mango_Mug_with_Lid_4.jpg?v=1788981060",
    "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Golden_Mango_Mug_with_Lid_3.jpg?v=1788981061",
@@ -2677,7 +2657,7 @@
   "url": "https://www.houseofceramics.in/products/minty-book-love-mug",
   "price": 395,
   "compareAt": 999,
-  "soldOut": true,
+  "soldOut": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Minty_Book_Love_Mug_4.jpg?v=1788980870",
    "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Minty_Book_Love_Mug_5.jpg?v=1788980869",
@@ -5898,23 +5878,6 @@
   ]
  },
  {
-  "id": "craftribal-10181901680929",
-  "brand": "craftribal",
-  "title": "Christmas Pines Mug",
-  "url": "https://craftribal.com/products/christmas-pines-mug",
-  "price": 399,
-  "compareAt": 2999,
-  "soldOut": false,
-  "images": [
-   "https://cdn.shopify.com/s/files/1/0789/1333/9681/files/60_773f2110-ea25-48b6-ba4b-8838d5a69bfd.jpg?v=1763193424",
-   "https://cdn.shopify.com/s/files/1/0789/1333/9681/files/59_9aa52e62-4398-4005-85ef-648957113e55.jpg?v=1763193424"
-  ],
-  "blurb": "The Christmas Pines Mug is a handcrafted ceramic cup featuring a beautifully painted Christmas tree inspired by winter pine forests. Perfect for hot chocolate, coffee, and festive gifting. Ideal for Christmas décor, holi",
-  "vibes": [
-   "everyday"
-  ]
- },
- {
   "id": "craftribal-10181407768865",
   "brand": "craftribal",
   "title": "Green Tree Mug",
@@ -7523,22 +7486,6 @@
   ]
  },
  {
-  "id": "craftribal-10181907743009",
-  "brand": "craftribal",
-  "title": "Santa’s Sip Mugs Combo (Pack of 4)",
-  "url": "https://craftribal.com/products/santa-s-sip-mugs-combo-pack-of-4",
-  "price": 1399,
-  "compareAt": 1799,
-  "soldOut": false,
-  "images": [
-   "https://cdn.shopify.com/s/files/1/0789/1333/9681/files/48_46b28ed5-086b-48dc-b051-986f612bb84d.jpg?v=1763193660"
-  ],
-  "blurb": "A festive 4-mug combo featuring Red Snow, Red Tree, Green Snow, and Green Tree designs. Ideal for Christmas gifting, winter drinkware, holiday décor, and hot chocolate lovers.. Perfect for hot chocolate, coffee, holiday ",
-  "vibes": [
-   "sets & combos"
-  ]
- },
- {
   "id": "craftribal-9709773750561",
   "brand": "craftribal",
   "title": "Set of 4 Bestelling Mugs",
@@ -7563,7 +7510,7 @@
   "url": "https://craftribal.com/products/dog-duck-panda-mug-combo-copy",
   "price": 1599,
   "compareAt": 1799,
-  "soldOut": false,
+  "soldOut": true,
   "images": [
    "https://cdn.shopify.com/s/files/1/0789/1333/9681/files/63_77abafba-65ea-40b9-aaf0-3fbeb425a050.jpg?v=1732783426"
   ],
@@ -7980,7 +7927,7 @@
   "url": "https://saabihouse.in/products/wavy-strawberry-bliss-mug",
   "price": 399,
   "compareAt": 599,
-  "soldOut": false,
+  "soldOut": true,
   "images": [
    "https://cdn.shopify.com/s/files/1/0670/7960/2336/files/Gemini_Generated_Image_cqa039cqa039cqa0.png?v=1764501299",
    "https://cdn.shopify.com/s/files/1/0670/7960/2336/files/WhatsApp_Image_2025-05-11_at_1.54.40_AM_1_87fe589b-5e65-4690-b52a-6490e4b5dd88.jpg?v=1764517189",
@@ -8468,7 +8415,7 @@
   "url": "https://saabihouse.in/products/small-daisy-tumbler",
   "price": 419,
   "compareAt": 599,
-  "soldOut": false,
+  "soldOut": true,
   "images": [
    "https://cdn.shopify.com/s/files/1/0670/7960/2336/files/pomelli_photoshoot_image_9_16_0426_15.jpg?v=1777616402",
    "https://cdn.shopify.com/s/files/1/0670/7960/2336/files/pomelli_photoshoot_image_9_16_0426_14.jpg?v=1777616402",
@@ -8504,7 +8451,7 @@
   "url": "https://saabihouse.in/products/blush-bow-pinteresty-ceramic-mug",
   "price": 429,
   "compareAt": 649,
-  "soldOut": false,
+  "soldOut": true,
   "images": [
    "https://cdn.shopify.com/s/files/1/0670/7960/2336/files/C70BE5FC-8008-478F-B08B-C09B8018DFB1_4_5005_c.jpg?v=1764518442",
    "https://cdn.shopify.com/s/files/1/0670/7960/2336/files/WhatsApp_Image_2025-05-11_at_1.54.40_AM_1.jpg?v=1775203680",
@@ -8999,7 +8946,7 @@
   "url": "https://saabihouse.in/products/the-red-bow-candy-stripe-cup-saucer-set",
   "price": 599,
   "compareAt": 899,
-  "soldOut": false,
+  "soldOut": true,
   "images": [
    "https://cdn.shopify.com/s/files/1/0670/7960/2336/files/pomelli_image_50.jpg?v=1770444076",
    "https://cdn.shopify.com/s/files/1/0670/7960/2336/files/pomelli_image_52.jpg?v=1770444076",
@@ -9036,7 +8983,7 @@
   "url": "https://saabihouse.in/products/diet-coke-ceramic-tumbler-with-straw",
   "price": 699,
   "compareAt": null,
-  "soldOut": false,
+  "soldOut": true,
   "images": [
    "https://cdn.shopify.com/s/files/1/0670/7960/2336/files/pomelli_photoshoot-3.jpg?v=1784475575",
    "https://cdn.shopify.com/s/files/1/0670/7960/2336/files/pomelli_photoshoot_image_1_1_0719.png?v=1784475575",
@@ -9093,7 +9040,7 @@
   "url": "https://saabihouse.in/products/minimal-pink-bow-tumbler-with-straw-and-lid",
   "price": 699,
   "compareAt": 999,
-  "soldOut": false,
+  "soldOut": true,
   "images": [
    "https://cdn.shopify.com/s/files/1/0670/7960/2336/files/Gemini_Generated_Image_dr1zmedr1zmedr1z.png?v=1765615989",
    "https://cdn.shopify.com/s/files/1/0670/7960/2336/files/Gemini_Generated_Image_k63ch4k63ch4k63c.png?v=1765615989",
@@ -9168,7 +9115,7 @@
   "url": "https://saabihouse.in/products/strawberry-ceramic-tumbler-with-straw-and-lid",
   "price": 699,
   "compareAt": 999,
-  "soldOut": false,
+  "soldOut": true,
   "images": [
    "https://cdn.shopify.com/s/files/1/0670/7960/2336/files/ChatGPTImageJun7_2026_11_08_23AM.png?v=1780812875",
    "https://cdn.shopify.com/s/files/1/0670/7960/2336/files/ChatGPTImageJun7_2026_11_06_31AM.png?v=1780812875",
@@ -9796,44 +9743,6 @@
   "blurb": "Warm and cosy! The Cocoa Buddy Sack Mug is a hand-painted ceramic mug with a charming cocoa buddy design — glossy finish, perfect for your favourite hot beverages. Product Details: Material: Ceramic Color: Multi-color Fi",
   "vibes": [
    "everyday"
-  ]
- },
- {
-  "id": "house-of-ceramics-15406100021397",
-  "brand": "house-of-ceramics",
-  "title": "Partners in Crime Brother Sister – Sage Mug Duo",
-  "url": "https://www.houseofceramics.in/products/partners-in-crime-brother-sister-sage-mug-duo",
-  "price": 785,
-  "compareAt": 1699,
-  "soldOut": false,
-  "images": [
-   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Partners_in_Crime_Brother_Sister_Sage_Mug_Duo_5.jpg?v=1791039778",
-   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Partners_in_Crime_Brother_Sister_Sage_Mug_Duo_1.jpg?v=1791039778",
-   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Partners_in_Crime_Brother_Sister_Sage_Mug_Duo_2.jpg?v=1791039778"
-  ],
-  "blurb": "For siblings who do everything together! The Partners in Crime Brother Sister – Sage Mug Duo is a set of 2 hand-painted ceramic mugs in fresh sage tones — the perfect gift for a brother-sister duo who share everything, i",
-  "vibes": [
-   "matcha green",
-   "sets & combos"
-  ]
- },
- {
-  "id": "house-of-ceramics-15406099988629",
-  "brand": "house-of-ceramics",
-  "title": "Like Father, Like Son – Blue Mug Duo",
-  "url": "https://www.houseofceramics.in/products/like-father-like-son-blue-mug-duo",
-  "price": 785,
-  "compareAt": 1699,
-  "soldOut": false,
-  "images": [
-   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Like_Father_Like_Son_Blue_Mug_Duo_6.jpg?v=1791039778",
-   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Like_Father_Like_Son_Blue_Mug_Duo_2.jpg?v=1791039778",
-   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Like_Father_Like_Son_Blue_Mug_Duo_5.jpg?v=1791039778"
-  ],
-  "blurb": "For the best duo! The Like Father, Like Son – Blue Mug Duo is a set of 2 hand-painted ceramic mugs in bold blue tones — one for dad and one for his little champ. A perfect gifting set for Father's Day or any special occa",
-  "vibes": [
-   "sets & combos",
-   "bold & blue"
   ]
  },
  {
@@ -10973,7 +10882,7 @@
   "url": "https://saabihouse.in/products/polar-bear-mug-with-lid",
   "price": 449,
   "compareAt": 619,
-  "soldOut": false,
+  "soldOut": true,
   "images": [
    "https://cdn.shopify.com/s/files/1/0670/7960/2336/files/Gemini_Generated_Image_muh35bmuh35bmuh3.jpg?v=1772043576",
    "https://cdn.shopify.com/s/files/1/0670/7960/2336/files/Gemini_Generated_Image_sgtbhtsgtbhtsgtb.jpg?v=1773340592",
@@ -11046,7 +10955,7 @@
   "url": "https://saabihouse.in/products/aqua-strips-ceramic-mug",
   "price": 379,
   "compareAt": 599,
-  "soldOut": false,
+  "soldOut": true,
   "images": [
    "https://cdn.shopify.com/s/files/1/0670/7960/2336/files/7BD82154-85CD-4ED9-BA44-66BEED99680C_1_201_a_e38a3c2b-f9ec-43fe-b770-99b6895f1b1e.heic?v=1750412127",
    "https://cdn.shopify.com/s/files/1/0670/7960/2336/files/6D7A1274-E322-42BB-824A-7C38BA5F1030_1_201_a.jpg?v=1752082530",
@@ -11521,7 +11430,7 @@
   "url": "https://www.houseofceramics.in/products/retro-diet-coke-can-sipper",
   "price": 525,
   "compareAt": 1199,
-  "soldOut": false,
+  "soldOut": true,
   "images": [
    "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Vintage_Coca-Cola_Can_Sipper_2.jpg?v=1785388755",
    "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Vintage_Coca-Cola_Can_Sipper.jpg?v=1785388755",
@@ -12229,6 +12138,312 @@
   "blurb": "Add a pop of playful charm to your coffee breaks with the Cute Green Polka Dot Ceramic Mug by Craftribal. Featuring a beautiful pastel green finish, adorable brown polka dots, and a unique wavy rim, this handcrafted mug ",
   "vibes": [
    "matcha green"
+  ]
+ },
+ {
+  "id": "house-of-ceramics-15589388091541",
+  "brand": "house-of-ceramics",
+  "title": "Santa's Wonderland Coffee Mug",
+  "url": "https://www.houseofceramics.in/products/santas-wonderland-coffee-mug",
+  "price": 425,
+  "compareAt": 799,
+  "soldOut": false,
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Santa_s_Wonderland_Coffee_Mug_2.jpg?v=1796569829",
+   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Santa_s_Wonderland_Coffee_Mug_1.jpg?v=1796569829",
+   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Santa_s_Wonderland_Coffee_Mug_3.jpg?v=1796569829"
+  ],
+  "blurb": "Step into Santa's wonderland with the Santa's Wonderland Coffee Mug. A cheerful hand-painted Christmas theme on a glossy ceramic finish makes it a fun mug for coffee, tea and hot chocolate, and a lovely festive gift. Mat",
+  "vibes": [
+   "chai & coffee"
+  ]
+ },
+ {
+  "id": "house-of-ceramics-15589387993237",
+  "brand": "house-of-ceramics",
+  "title": "Evergreen Wishes Coffee Mug",
+  "url": "https://www.houseofceramics.in/products/evergreen-wishes-coffee-mug",
+  "price": 399,
+  "compareAt": 799,
+  "soldOut": false,
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Evergreen_Wishes_Coffee_Mug_1.jpg?v=1796569829",
+   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Evergreen_Wishes_Coffee_Mug_2.jpg?v=1796569829",
+   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Evergreen_Wishes_Coffee_Mug_3.jpg?v=1796569829"
+  ],
+  "blurb": "Bring calm, forest-green festive cheer to your mornings with the Evergreen Wishes Coffee Mug. Its hand-painted Christmas design and glossy ceramic finish make it a charming mug for coffee and tea, and a thoughtful gift f",
+  "vibes": [
+   "chai & coffee"
+  ]
+ },
+ {
+  "id": "house-of-ceramics-15589387960469",
+  "brand": "house-of-ceramics",
+  "title": "Ruby Christmas Wishes Coffee Mug",
+  "url": "https://www.houseofceramics.in/products/ruby-christmas-wishes-coffee-mug",
+  "price": 399,
+  "compareAt": 799,
+  "soldOut": false,
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Ruby_Christmas_Wishes_Coffee_Mug_1.jpg?v=1796569830",
+   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Ruby_Christmas_Wishes_Coffee_Mug_2.jpg?v=1796569830",
+   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Ruby_Christmas_Wishes_Coffee_Mug_3.jpg?v=1796569829"
+  ],
+  "blurb": "Send warm Christmas wishes with the Ruby Christmas Wishes Coffee Mug. Rich ruby-red tones, a hand-painted festive design and a glossy ceramic finish make every sip of coffee, tea or cocoa feel special, and it makes a lov",
+  "vibes": [
+   "chai & coffee"
+  ]
+ },
+ {
+  "id": "house-of-ceramics-15589387894933",
+  "brand": "house-of-ceramics",
+  "title": "Watermelon Crush Ceramic Coffee Mug",
+  "url": "https://www.houseofceramics.in/products/watermelon-crush-ceramic-coffee-mug",
+  "price": 399,
+  "compareAt": 799,
+  "soldOut": false,
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Watermelon_Crush_Ceramic_Coffee_Mug_1.jpg?v=1796569829",
+   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Watermelon_Crush_Ceramic_Coffee_Mug_3.jpg?v=1796569829",
+   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Watermelon_Crush_Ceramic_Coffee_Mug_2.jpg?v=1796569829"
+  ],
+  "blurb": "Fresh, juicy and fun, the Watermelon Crush Ceramic Coffee Mug brings a splash of summer-fruit colour to your coffee time. Its hand-painted watermelon-inspired design and glossy ceramic finish make it a cheerful everyday ",
+  "vibes": [
+   "chai & coffee"
+  ]
+ },
+ {
+  "id": "house-of-ceramics-15582733303957",
+  "brand": "house-of-ceramics",
+  "title": "Cozy Fairytale Cottage",
+  "url": "https://www.houseofceramics.in/products/cozy-fairytale-cottage",
+  "price": 625,
+  "compareAt": 1099,
+  "soldOut": false,
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Cozy_Fairytale_Cottage_1.jpg?v=1796360679",
+   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Cozy_Fairytale_Cottage_5.jpg?v=1796360679",
+   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Cozy_Fairytale_Cottage_3.jpg?v=1796360678"
+  ],
+  "blurb": "Step into a storybook with the Cozy Fairytale Cottage, a charming ceramic cottage that works two ways: as a coffee mug with a cap, or as an incense holder. Its glossy hand-painted finish adds a warm, whimsical touch to y",
+  "vibes": [
+   "everyday"
+  ]
+ },
+ {
+  "id": "house-of-ceramics-15581545889941",
+  "brand": "house-of-ceramics",
+  "title": "Beautiful You Coffee Mug",
+  "url": "https://www.houseofceramics.in/products/beautiful-you-coffee-mug",
+  "price": 450,
+  "compareAt": 899,
+  "soldOut": false,
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Beautiful_You_Coffee_Mug_1.jpg?v=1796322178",
+   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Beautiful_You_Coffee_Mug_3.jpg?v=1796322177",
+   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Beautiful_You_Coffee_Mug_2.jpg?v=1796322178"
+  ],
+  "blurb": "A little reminder to feel your best every day. The Beautiful You Coffee Mug features a hand-painted design on a glossy ceramic finish, making it a thoughtful gift for friends, family and colleagues, and a pretty everyday",
+  "vibes": [
+   "chai & coffee"
+  ]
+ },
+ {
+  "id": "house-of-ceramics-15581545857173",
+  "brand": "house-of-ceramics",
+  "title": "Candy Cane Christmas Coffee Mug",
+  "url": "https://www.houseofceramics.in/products/candy-cane-christmas-coffee-mug",
+  "price": 425,
+  "compareAt": 899,
+  "soldOut": false,
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Candy_Cane_Christmas_Coffee_Mug_1.jpg?v=1796322178",
+   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Candy_Cane_Christmas_Coffee_Mug_3.jpg?v=1796322177",
+   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Candy_Cane_Christmas_Coffee_Mug_2.jpg?v=1796322178"
+  ],
+  "blurb": "Sweeten your season with the Candy Cane Christmas Coffee Mug. Its hand-painted candy-cane inspired design in festive red and white on a glossy ceramic finish brings playful Christmas spirit to your coffee time. Material:",
+  "vibes": [
+   "chai & coffee"
+  ]
+ },
+ {
+  "id": "house-of-ceramics-15581545824405",
+  "brand": "house-of-ceramics",
+  "title": "Christmas Magic Coffee Mug",
+  "url": "https://www.houseofceramics.in/products/christmas-magic-coffee-mug",
+  "price": 395,
+  "compareAt": 799,
+  "soldOut": false,
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Christmas_Magic_Coffee_Mug_1.jpg?v=1796322178",
+   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Christmas_Magic_Coffee_Mug_3.jpg?v=1796322176",
+   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Christmas_Magic_Coffee_Mug_2.jpg?v=1796322178"
+  ],
+  "blurb": "Bring a little magic to your Christmas with the Christmas Magic Coffee Mug. Its hand-painted festive design on glossy ceramic turns every coffee, tea or cocoa break into a special moment, and it makes a lovely gift. Mate",
+  "vibes": [
+   "chai & coffee"
+  ]
+ },
+ {
+  "id": "house-of-ceramics-15581545791637",
+  "brand": "house-of-ceramics",
+  "title": "Jolly Rudolph Coffee Mug",
+  "url": "https://www.houseofceramics.in/products/jolly-rudolph-coffee-mug",
+  "price": 395,
+  "compareAt": 799,
+  "soldOut": false,
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Jolly_Rudolph_Coffee_Mug_1.jpg?v=1796322178",
+   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Jolly_Rudolph_Coffee_Mug_3.jpg?v=1796322177",
+   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Jolly_Rudolph_Coffee_Mug_2.jpg?v=1796322178"
+  ],
+  "blurb": "Let Rudolph lead the way to a happy holiday with the Jolly Rudolph Coffee Mug. A fun hand-painted reindeer-themed design on a glossy ceramic finish makes it a favourite for kids and adults alike, and a delightful Christm",
+  "vibes": [
+   "chai & coffee"
+  ]
+ },
+ {
+  "id": "house-of-ceramics-15581545726101",
+  "brand": "house-of-ceramics",
+  "title": "Merry Mistletoe Coffee Mug",
+  "url": "https://www.houseofceramics.in/products/merry-mistletoe-coffee-mug",
+  "price": 395,
+  "compareAt": 799,
+  "soldOut": false,
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Merry_Mistletoe_Coffee_Mug_1.jpg?v=1796322178",
+   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Merry_Mistletoe_Coffee_Mug_3.jpg?v=1796322178",
+   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Merry_Mistletoe_Coffee_Mug_2.jpg?v=1796322178"
+  ],
+  "blurb": "Pair your coffee with a little holiday romance with the Merry Mistletoe Coffee Mug. Hand-painted mistletoe-inspired details on a glossy ceramic finish give it a charming festive look for Christmas mornings and gifting. M",
+  "vibes": [
+   "chai & coffee"
+  ]
+ },
+ {
+  "id": "house-of-ceramics-15581545693333",
+  "brand": "house-of-ceramics",
+  "title": "Christmas Wishes Coffee Mug",
+  "url": "https://www.houseofceramics.in/products/christmas-wishes-coffee-mug",
+  "price": 395,
+  "compareAt": 799,
+  "soldOut": false,
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Christmas_Wishes_Coffee_Mug_1.jpg?v=1796322178",
+   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Christmas_Wishes_Coffee_Mug_3.jpg?v=1796322177",
+   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Christmas_Wishes_Coffee_Mug_2.jpg?v=1796322178"
+  ],
+  "blurb": "Send warm wishes with the Christmas Wishes Coffee Mug. A hand-painted festive design on glossy ceramic makes it a heartfelt gift for family and friends, and a cheerful companion for your own holiday mornings. Material: C",
+  "vibes": [
+   "chai & coffee"
+  ]
+ },
+ {
+  "id": "house-of-ceramics-15581545463957",
+  "brand": "house-of-ceramics",
+  "title": "Scarlet Christmas Tree Coffee Mug",
+  "url": "https://www.houseofceramics.in/products/scarlet-christmas-tree-coffee-mug",
+  "price": 395,
+  "compareAt": 799,
+  "soldOut": false,
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Scarlet_Christmas_Tree_Coffee_Mug_1.jpg?v=1796322178",
+   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Scarlet_Christmas_Tree_Coffee_Mug_2.jpg?v=1796322177",
+   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Scarlet_Christmas_Tree_Coffee_Mug_3.jpg?v=1796322178"
+  ],
+  "blurb": "Add a pop of red to your holidays with the Scarlet Christmas Tree Coffee Mug. Its hand-painted Christmas tree design in festive scarlet tones on a glossy ceramic finish makes every cup of coffee feel like a celebration. ",
+  "vibes": [
+   "chai & coffee"
+  ]
+ },
+ {
+  "id": "house-of-ceramics-15581545431189",
+  "brand": "house-of-ceramics",
+  "title": "Evergreen Christmas Coffee Mug",
+  "url": "https://www.houseofceramics.in/products/evergreen-christmas-coffee-mug",
+  "price": 395,
+  "compareAt": 799,
+  "soldOut": false,
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Evergreen_Christmas_Coffee_Mug_1.jpg?v=1796322178",
+   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Evergreen_Christmas_Coffee_Mug_2.jpg?v=1796322177",
+   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Evergreen_Christmas_Coffee_Mug_3.jpg?v=1796322178"
+  ],
+  "blurb": "Celebrate the season with the Evergreen Christmas Coffee Mug. Hand-painted with evergreen Christmas motifs on a glossy ceramic body, it is a classic festive mug for your daily coffee and a perfect Christmas gift. Materia",
+  "vibes": [
+   "chai & coffee"
+  ]
+ },
+ {
+  "id": "house-of-ceramics-15581545365653",
+  "brand": "house-of-ceramics",
+  "title": "Festive Pine Coffee Mug",
+  "url": "https://www.houseofceramics.in/products/festive-pine-coffee-mug",
+  "price": 395,
+  "compareAt": 799,
+  "soldOut": false,
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Festive_Pine_Coffee_Mug_1.jpg?v=1796322178",
+   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Festive_Pine_Coffee_Mug_2.jpg?v=1796322177",
+   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Festive_Pine_Coffee_Mug_3.jpg?v=1796322178"
+  ],
+  "blurb": "Bring the charm of the winter forest to your table with the Festive Pine Coffee Mug. Its hand-painted pine-inspired design on a glossy ceramic finish adds a cosy Christmas touch to your morning coffee or evening tea. Mat",
+  "vibes": [
+   "chai & coffee"
+  ]
+ },
+ {
+  "id": "house-of-ceramics-15581545332885",
+  "brand": "house-of-ceramics",
+  "title": "Jolly Jingles Ceramic Coffee Mug",
+  "url": "https://www.houseofceramics.in/products/jolly-jingles-ceramic-coffee-mug",
+  "price": 395,
+  "compareAt": 799,
+  "soldOut": false,
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Jolly_Jingles_Ceramic_Coffee_Mug_1.jpg?v=1796322179",
+   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Jolly_Jingles_Ceramic_Coffee_Mug_3.jpg?v=1796322177",
+   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Jolly_Jingles_Ceramic_Coffee_Mug_2.jpg?v=1796322178"
+  ],
+  "blurb": "Ring in the season with the Jolly Jingles Ceramic Coffee Mug. Hand-painted with cheerful jingle-bell style Christmas details on a glossy ceramic body, it brings holiday joy to every sip and makes a thoughtful festive gif",
+  "vibes": [
+   "chai & coffee"
+  ]
+ },
+ {
+  "id": "house-of-ceramics-15581545300117",
+  "brand": "house-of-ceramics",
+  "title": "Merry Ribbons Coffee Mug",
+  "url": "https://www.houseofceramics.in/products/merry-ribbons-coffee-mug",
+  "price": 395,
+  "compareAt": 799,
+  "soldOut": false,
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Merry_Ribbons_Coffee_Mug_1.jpg?v=1796322178",
+   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Merry_Ribbons_Coffee_Mug_3.jpg?v=1796322178",
+   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Merry_Ribbons_Coffee_Mug_2.jpg?v=1796322178"
+  ],
+  "blurb": "Wrap your mornings in festive cheer with the Merry Ribbons Coffee Mug. Its hand-painted ribbon-inspired design on a glossy ceramic finish makes it a charming Christmas mug for coffee, tea or hot chocolate, and a lovely g",
+  "vibes": [
+   "chai & coffee"
+  ]
+ },
+ {
+  "id": "house-of-ceramics-15581545267349",
+  "brand": "house-of-ceramics",
+  "title": "Spooky Pumpkin Ceramic Mug with Lid",
+  "url": "https://www.houseofceramics.in/products/spooky-pumpkin-ceramic-mug-with-lid",
+  "price": 450,
+  "compareAt": 899,
+  "soldOut": false,
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Spooky_Pumpkin_Ceramic_Mug_with_Lid_1.jpg?v=1796322178",
+   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Spooky_Pumpkin_Ceramic_Mug_with_Lid_2.jpg?v=1796322178",
+   "https://cdn.shopify.com/s/files/1/0691/2406/3381/files/Spooky_Pumpkin_Ceramic_Mug_with_Lid_3.jpg?v=1796322178"
+  ],
+  "blurb": "Add a playful twist to your coffee time with the Spooky Pumpkin Ceramic Mug with Lid. This glossy hand-painted ceramic mug comes with a matching lid that keeps your drink warm and clean, making it a fun pick for desks, c",
+  "vibes": [
+   "with a lid"
   ]
  }
 ]
